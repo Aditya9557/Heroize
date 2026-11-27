@@ -1,0 +1,15 @@
+venv/
+venv311/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.idea/
+.DS_Store
+*.zip
+.env
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.pytest_cache/

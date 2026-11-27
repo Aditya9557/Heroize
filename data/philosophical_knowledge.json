@@ -1,0 +1,330 @@
+[
+  {
+    "id": "doc1",
+    "tradition": "Stoicism",
+    "thinker": "Marcus Aurelius",
+    "concept": "Control",
+    "themes": ["Fear", "Self-Control", "Discipline"],
+    "principle": "Focus on what you can control",
+    "summary": "Stoics teach that we should distinguish between what is within our power and what is not, cultivating inner calm by accepting external events.",
+    "practice_steps": [
+      {
+        "title": "Morning Reflection",
+        "explanation": "Recall the things you can control today.",
+        "instruction": "Spend five minutes after waking writing down controllable vs uncontrollable items."
+      },
+      {
+        "title": "Negative Visualization",
+        "explanation": "Imagine loss of what you value to appreciate it.",
+        "instruction": "Visualize a scenario where your fear is absent and notice the feeling of confidence."
+      }
+    ],
+    "source": "Meditations, Book 2"
+  },
+  {
+    "id": "doc2",
+    "tradition": "Stoicism",
+    "thinker": "Epictetus",
+    "concept": "Freedom",
+    "themes": ["Fear", "Courage"],
+    "principle": "Freedom comes from internal mastery",
+    "summary": "Epictetus emphasizes that true freedom is achieved when we are not enslaved by our passions.",
+    "practice_steps": [
+      {
+        "title": "Evening Review",
+        "explanation": "Assess moments where you reacted to fear.",
+        "instruction": "Write down incidents where fear guided your actions and consider alternative stoic responses."
+      }
+    ],
+    "source": "Enchiridion"
+  },
+  {
+    "id": "doc3",
+    "tradition": "Vedanta",
+    "thinker": "Shankaracharya",
+    "concept": "Self",
+    "themes": ["Awareness", "Purpose"],
+    "principle": "Realize the true Self beyond the ego",
+    "summary": "Vedanta teaches that the ultimate reality is the non‑dual Brahman, and recognizing this dissolves fear.",
+    "practice_steps": [
+      {
+        "title": "Self‑Inquiry",
+        "explanation": "Ask 'Who am I?' to detach from fears.",
+        "instruction": "Sit quietly and repeatedly ask the question, noting any mental resistance."
+      }
+    ],
+    "source": "Brahma Sutras Commentary"
+  },
+  {
+    "id": "doc4",
+    "tradition": "Buddhism",
+    "thinker": "Thích Nhất Hạnh",
+    "concept": "Mindfulness",
+    "themes": ["Fear", "Acceptance"],
+    "principle": "Stay present with sensations without judgment",
+    "summary": "Mindfulness allows us to observe fear as a fleeting mental event, reducing its grip.",
+    "practice_steps": [
+      {
+        "title": "Breathing Meditation",
+        "explanation": "Focus on the breath whenever fear arises.",
+        "instruction": "Inhale for four counts, exhale for six, noticing fear sensations without reacting."
+      }
+    ],
+    "source": "The Miracle of Mindfulness"
+  },
+  {
+    "id": "doc5",
+    "tradition": "Existentialism",
+    "thinker": "Jean-Paul Sartre",
+    "concept": "Freedom",
+    "themes": ["Purpose", "Courage"],
+    "principle": "Create meaning through choices",
+    "summary": "Sartre argues that individuals are condemned to be free; embracing this freedom combats fear.",
+    "practice_steps": [
+      {
+        "title": "Choice Journal",
+        "explanation": "Record daily choices to become aware of agency.",
+        "instruction": "Each evening list three decisions you made and reflect on their impact."
+      }
+    ],
+    "source": "Existentialism is a Humanism"
+  },
+  {
+    "id": "doc6",
+    "tradition": "Stoicism",
+    "thinker": "Seneca",
+    "concept": "Resilience",
+    "themes": ["Discipline", "Self-Control"],
+    "principle": "Adversity builds character",
+    "summary": "Seneca teaches that hardships are opportunities to practice virtue and strengthen resolve.",
+    "practice_steps": [
+      {
+        "title": "Voluntary Discomfort",
+        "explanation": "Expose yourself to minor hardships intentionally.",
+        "instruction": "Take a cold shower or skip a comfort for a day to build resilience."
+      }
+    ],
+    "source": "Letters from a Stoic"
+  },
+  {
+    "id": "doc7",
+    "tradition": "Buddhism",
+    "thinker": "Dalai Lama",
+    "concept": "Compassion",
+    "themes": ["Attachment", "Relationships"],
+    "principle": "Cultivate compassion to reduce attachment",
+    "summary": "Compassionate concern for all beings loosens self‑centered attachments that cause fear.",
+    "practice_steps": [
+      {
+        "title": "Loving‑Kindness",
+        "explanation": "Send goodwill to those you fear losing.",
+        "instruction": "Silently repeat: May you be safe, may you be happy, directed at a loved one."
+      }
+    ],
+    "source": "The Art of Happiness"
+  },
+  {
+    "id": "doc8",
+    "tradition": "Vedanta",
+    "thinker": "Ramana Maharshi",
+    "concept": "Self‑Inquiry",
+    "themes": ["Self-Control", "Awareness"],
+    "principle": "The question 'Who am I?' reveals the false ego",
+    "summary": "By turning attention inward, one discovers the ever‑present awareness beyond fear.",
+    "practice_steps": [
+      {
+        "title": "Witnessing Practice",
+        "explanation": "Observe thoughts as they arise without identification.",
+        "instruction": "When fear thoughts appear, simply note them as 'thought' and let them pass."
+      }
+    ],
+    "source": "Talks with Sri Ramana"
+  },
+  {
+    "id": "doc9",
+    "tradition": "Existentialism",
+    "thinker": "Albert Camus",
+    "concept": "Absurd",
+    "themes": ["Fear", "Purpose"],
+    "principle": "Embrace the absurd to find personal meaning",
+    "summary": "Camus suggests that confronting the absurdity of existence frees us from paralysis of fear.",
+    "practice_steps": [
+      {
+        "title": "Absurdity Reflection",
+        "explanation": "Write about a situation that feels meaningless.",
+        "instruction": "Identify how you can act despite its lack of inherent purpose."
+      }
+    ],
+    "source": "The Myth of Sisyphus"
+  },
+  {
+    "id": "doc10",
+    "tradition": "Stoicism",
+    "thinker": "Marcus Aurelius",
+    "concept": "Amor Fati",
+    "themes": ["Acceptance", "Courage"],
+    "principle": "Love your fate, even its challenges",
+    "summary": "Accepting whatever happens with love transforms fear into purposeful action.",
+    "practice_steps": [
+      {
+        "title": "Fate Acceptance",
+        "explanation": "When a setback occurs, verbalize acceptance.",
+        "instruction": "Say, ‘I welcome what happens; it is an opportunity.’"
+      }
+    ],
+    "source": "Meditations, Book 8"
+  },
+  {
+    "id": "doc11",
+    "tradition": "Buddhism",
+    "thinker": "Bodhidharma",
+    "concept": "Non‑attachment",
+    "themes": ["Attachment", "Anger"],
+    "principle": "Let go of clinging to thoughts and emotions",
+    "summary": "Non‑attachment reduces the intensity of fear and anger by seeing them as transient.",
+    "practice_steps": [
+      {
+        "title": "Thought Labeling",
+        "explanation": "Name emotions as they arise.",
+        "instruction": "When anger surfaces, simply label it ‘anger’ and observe without reacting."
+      }
+    ],
+    "source": "The Zen Teaching of Bodhidharma"
+  },
+  {
+    "id": "doc12",
+    "tradition": "Stoicism",
+    "thinker": "Epictetus",
+    "concept": "Voluntary Action",
+    "themes": ["Discipline", "Purpose"],
+    "principle": "Act according to reason, not impulse",
+    "summary": "Choosing actions aligned with rational values counters impulsive fear responses.",
+    "practice_steps": [
+      {
+        "title": "Value‑Based Decision",
+        "explanation": "Before acting, ask: does this align with my core values?",
+        "instruction": "Pause and write a quick note before major decisions."
+      }
+    ],
+    "source": "Discourses"
+  },
+  {
+    "id": "doc13",
+    "tradition": "Vedanta",
+    "thinker": "Mahatma Gandhi",
+    "concept": "Satyagraha",
+    "themes": ["Courage", "Social Responsibility"],
+    "principle": "Truth‑force empowers peaceful resistance",
+    "summary": "Applying satyagraha cultivates inner courage and confidence in the face of oppression.",
+    "practice_steps": [
+      {
+        "title": "Truth Commitment",
+        "explanation": "Declare a personal truth you will uphold today.",
+        "instruction": "Write it down and act in alignment, even if uncomfortable."
+      }
+    ],
+    "source": "Gandhi’s Autobiography"
+  },
+  {
+    "id": "doc14",
+    "tradition": "Existentialism",
+    "thinker": "Simone de Beauvoir",
+    "concept": "Freedom of the Other",
+    "themes": ["Relationships", "Purpose"],
+    "principle": "Freedom is realized through authentic relationships",
+    "summary": "Authentic engagement with others provides a sense of purpose that mitigates existential fear.",
+    "practice_steps": [
+      {
+        "title": "Authentic Dialogue",
+        "explanation": "Share a vulnerable thought with a trusted person.",
+        "instruction": "Choose one conversation today to express a genuine feeling."
+      }
+    ],
+    "source": "The Second Sex"
+  },
+  {
+    "id": "doc15",
+    "tradition": "Stoicism",
+    "thinker": "Seneca",
+    "concept": "Tranquility",
+    "themes": ["Fear", "Acceptance"],
+    "principle": "Peace comes from aligning expectations with reality",
+    "summary": "Accepting the limits of control eliminates fear of the unknown.",
+    "practice_steps": [
+      {
+        "title": "Expectation Check",
+        "explanation": "Write down expectations and evaluate their realism.",
+        "instruction": "Each morning list three expectations and rate their controllability."
+      }
+    ],
+    "source": "On the Shortness of Life"
+  },
+  {
+    "id": "doc16",
+    "tradition": "Buddhism",
+    "thinker": "Nagarjuna",
+    "concept": "Emptiness",
+    "themes": ["Fear", "Attachment"],
+    "principle": "All phenomena lack inherent existence",
+    "summary": "Understanding emptiness dissolves the grip of fearful attachments.",
+    "practice_steps": [
+      {
+        "title": "Empty Object Meditation",
+        "explanation": "Contemplate an object’s lack of independent essence.",
+        "instruction": "Choose a everyday object and mentally deconstruct its parts and relationships."
+      }
+    ],
+    "source": "Mulamadhyamakakarika"
+  },
+  {
+    "id": "doc17",
+    "tradition": "Vedanta",
+    "thinker": "Swami Vivekananda",
+    "concept": "Divine Potential",
+    "themes": ["Courage", "Purpose"],
+    "principle": "Recognize the divine spark within to act boldly",
+    "summary": "Realizing one's divine nature empowers confident action against fear.",
+    "practice_steps": [
+      {
+        "title": "Divine Affirmation",
+        "explanation": "Repeat a mantra affirming inner divinity.",
+        "instruction": "Say ‘I am the divine light within’ three times each morning."
+      }
+    ],
+    "source": "Complete Works of Swami Vivekananda"
+  },
+  {
+    "id": "doc18",
+    "tradition": "Existentialism",
+    "thinker": "Fyodor Dostoevsky",
+    "concept": "Freedom and Responsibility",
+    "themes": ["Fear", "Purpose"],
+    "principle": "Freedom entails responsibility for one’s choices",
+    "summary": "Acknowledging responsibility for our actions reduces paralysis from fear.",
+    "practice_steps": [
+      {
+        "title": "Responsibility Ledger",
+        "explanation": "Track decisions and own their outcomes.",
+        "instruction": "Maintain a simple log of key choices and reflect weekly."
+      }
+    ],
+    "source": "Notes from Underground"
+  },
+  {
+    "id": "doc19",
+    "tradition": "Stoicism",
+    "thinker": "Musonius Rufus",
+    "concept": "Education",
+    "themes": ["Discipline", "Self-Control"],
+    "principle": "Education shapes virtuous character",
+    "summary": "Studying philosophy daily builds disciplined habits that counter fear.",
+    "practice_steps": [
+      {
+        "title": "Daily Reading",
+        "explanation": "Spend time reading a philosophical passage.",
+        "instruction": "Read 10 minutes of a Stoic text each morning and note a key lesson."
+      }
+    ],
+    "source": "Lectures of Musonius Rufus"
+  }
+]

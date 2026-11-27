@@ -1,0 +1,38 @@
+[
+  {
+    "profile_id": "profile_stoic_resilience",
+    "name": "Marcus Learner",
+    "goal": "Build emotional resilience, master impulse control, and face professional uncertainty with composure.",
+    "preferred_tradition": "Stoicism",
+    "preferred_themes": ["Discipline", "Self-Control", "Acceptance"],
+    "preferred_tone": "calm",
+    "description": "Professional seeking grounded daily practices to manage high-pressure environments through classical Stoic virtues."
+  },
+  {
+    "profile_id": "profile_buddhist_mindfulness",
+    "name": "Ananya Seeker",
+    "goal": "Overcome anxiety related to future outcomes and release unhealthy attachments.",
+    "preferred_tradition": "Buddhism",
+    "preferred_themes": ["Attachment", "Awareness", "Fear"],
+    "preferred_tone": "reflective",
+    "description": "Student looking for mindfulness, non-attachment, and meditative awareness to alleviate chronic stress."
+  },
+  {
+    "profile_id": "profile_existential_purpose",
+    "name": "Jean Inquirer",
+    "goal": "Find genuine personal meaning and authentic purpose during a major life transition.",
+    "preferred_tradition": "Existentialism",
+    "preferred_themes": ["Purpose", "Courage", "Relationships"],
+    "preferred_tone": "practical",
+    "description": "Creative professional navigating career change who values personal freedom and radical responsibility."
+  },
+  {
+    "profile_id": "profile_vedanta_awareness",
+    "name": "Rohan Contemplator",
+    "goal": "Cultivate deep self-inquiry, transcend ego-driven fear, and recognize internal strength.",
+    "preferred_tradition": "Vedanta",
+    "preferred_themes": ["Awareness", "Courage", "Purpose"],
+    "preferred_tone": "calm",
+    "description": "Spiritual practitioner seeking Vedantic self-realization and inner peace beyond temporal anxieties."
+  }
+]

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Heroize – Personalized Philosophical Guidance</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Heroize</h1>
+    <section>
+        <p>Enter your personal question or goal and select your philosophical preferences.</p>
+        <label for="query">Question / Goal</label>
+        <textarea id="query" placeholder="e.g., I want to overcome fear and develop confidence."></textarea>
+        <label for="tradition">Philosophical Tradition</label>
+        <select id="tradition"><option value="">-- any --</option></select>
+        <label for="themes">Themes (Ctrl+Click to select multiple)</label>
+        <select id="themes" multiple size="6"></select>
+        <label for="tone">Tone</label>
+        <select id="tone">
+            <option value="calm" selected>Calm</option>
+            <option value="energetic">Energetic</option>
+            <option value="reflective">Reflective</option>
+        </select>
+        <label for="mode">Retrieval Mode</label>
+        <select id="mode">
+            <option value="personalized" selected>Personalized</option>
+            <option value="baseline">Baseline</option>
+        </select>
+        <button id="generateBtn">Generate Guidance</button>
+    </section>
+    <section id="resultSection" class="result" style="display:none;">
+        <h2>Guidance</h2>
+        <pre id="explanation"></pre>
+        <h3>Practice Steps</h3>
+        <pre id="steps"></pre>
+        <h3>Retrieved Sources</h3>
+        <pre id="sources"></pre>
+        <h3>Scoring Details</h3>
+        <pre id="scores"></pre>
+    </section>
+</div>
+<script src="/static/script.js"></script>
+</body>
+</html>

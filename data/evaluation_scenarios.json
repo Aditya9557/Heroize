@@ -1,0 +1,114 @@
+[
+  {
+    "scenario_id": "s1",
+    "query": "I want to overcome fear and develop confidence.",
+    "expected_tradition": "Stoicism",
+    "expected_themes": ["Fear", "Courage"],
+    "relevant_document_ids": ["doc1", "doc2", "doc6", "doc10", "doc15"]
+  },
+  {
+    "scenario_id": "s2",
+    "query": "How can I improve self‑control and discipline?",
+    "expected_tradition": "Stoicism",
+    "expected_themes": ["Discipline", "Self-Control"],
+    "relevant_document_ids": ["doc1", "doc6", "doc12", "doc19"]
+  },
+  {
+    "scenario_id": "s3",
+    "query": "I feel attached to material possessions and want to let go.",
+    "expected_tradition": "Buddhism",
+    "expected_themes": ["Attachment"],
+    "relevant_document_ids": ["doc7", "doc11", "doc16"]
+  },
+  {
+    "scenario_id": "s4",
+    "query": "What is the purpose of my life?",
+    "expected_tradition": "Existentialism",
+    "expected_themes": ["Purpose"],
+    "relevant_document_ids": ["doc5", "doc9", "doc14", "doc18"]
+  },
+  {
+    "scenario_id": "s5",
+    "query": "How can I cultivate inner peace through awareness?",
+    "expected_tradition": "Vedanta",
+    "expected_themes": ["Awareness"],
+    "relevant_document_ids": ["doc3", "doc8"]
+  },
+  {
+    "scenario_id": "s6",
+    "query": "I struggle with anger; how to manage it?",
+    "expected_tradition": "Buddhism",
+    "expected_themes": ["Anger"],
+    "relevant_document_ids": ["doc11"]
+  },
+  {
+    "scenario_id": "s7",
+    "query": "How can I develop courage for social responsibility?",
+    "expected_tradition": "Vedanta",
+    "expected_themes": ["Courage", "Social Responsibility"],
+    "relevant_document_ids": ["doc13"]
+  },
+  {
+    "scenario_id": "s8",
+    "query": "I want to accept my fate and act bravely.",
+    "expected_tradition": "Stoicism",
+    "expected_themes": ["Acceptance", "Courage"],
+    "relevant_document_ids": ["doc10", "doc15"]
+  },
+  {
+    "scenario_id": "s9",
+    "query": "How to build authentic relationships?",
+    "expected_tradition": "Existentialism",
+    "expected_themes": ["Relationships"],
+    "relevant_document_ids": ["doc14"]
+  },
+  {
+    "scenario_id": "s10",
+    "query": "I feel fearful about the future; need reflection.",
+    "expected_tradition": "Stoicism",
+    "expected_themes": ["Fear"],
+    "relevant_document_ids": ["doc1", "doc2", "doc15", "doc6"]
+  },
+  {
+    "scenario_id": "s11",
+    "query": "How can I practice non‑attachment?",
+    "expected_tradition": "Buddhism",
+    "expected_themes": ["Attachment"],
+    "relevant_document_ids": ["doc7", "doc11", "doc16"]
+  },
+  {
+    "scenario_id": "s12",
+    "query": "What daily practice helps with self‑discipline?",
+    "expected_tradition": "Stoicism",
+    "expected_themes": ["Discipline"],
+    "relevant_document_ids": ["doc6", "doc12", "doc19"]
+  },
+  {
+    "scenario_id": "s13",
+    "query": "How to find purpose through philosophy?",
+    "expected_tradition": "Existentialism",
+    "expected_themes": ["Purpose"],
+    "relevant_document_ids": ["doc5", "doc9", "doc14", "doc18"]
+  },
+  {
+    "scenario_id": "s14",
+    "query": "Help me develop confidence using divine potential.",
+    "expected_tradition": "Vedanta",
+    "expected_themes": ["Courage", "Purpose"],
+    "relevant_document_ids": ["doc17"]
+  },
+  {
+    "scenario_id": "s15",
+    "query": "What philosophical steps reduce fear of failure?",
+    "expected_tradition": "Stoicism",
+    "expected_themes": ["Fear", "Discipline"],
+    "relevant_document_ids": ["doc1", "doc6", "doc15"]
+  },
+  {
+    "scenario_id": "s16",
+    "query": "How to live authentically despite absurdity?",
+    "expected_tradition": "Existentialism",
+    "expected_themes": ["Fear", "Purpose"],
+    "relevant_document_ids": ["doc9", "doc18"]
+  }
+]
